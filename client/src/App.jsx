@@ -189,11 +189,12 @@ export default function App() {
             <div className="editor-toolbar">
               <div className="left">
                 <label className="label">Language</label>
-                <select
-                  value={language}
-                  onChange={(e) => setLanguage(e.target.value)}
-                  className="select-lang"
-                >
+               <select
+  value={language}
+  onChange={(e) => setLanguage(e.target.value)}
+  className="bg-slate-800 text-slate-100 border border-slate-700 rounded px-2 py-1 text-sm focus:bg-slate-800"
+>
+
                   <option value="javascript">JavaScript</option>
                   <option value="python">Python</option>
                   <option value="cpp">C++</option>
